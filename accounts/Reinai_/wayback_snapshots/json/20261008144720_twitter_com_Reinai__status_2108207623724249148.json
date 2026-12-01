@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1668234754125344768",
+    "conversation_id": "2108207623724249148",
+    "created_at": "2026-10-08T14:47:20.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:47:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108207623724249148"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1432466483423051776",
+          "start": 3,
+          "username": "r556zQfUgNZldW0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108207623724249148",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7306
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107759518411309219",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @r556zQfUgNZldW0: ちょっと注意されただけで死にたくなる"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1668234754125344768",
+        "conversation_id": "2108207623724249148",
+        "created_at": "2026-10-08T14:47:20.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:47:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108207623724249148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1432466483423051776",
+              "start": 3,
+              "username": "r556zQfUgNZldW0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108207623724249148",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7306
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107759518411309219",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @r556zQfUgNZldW0: ちょっと注意されただけで死にたくなる"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1432466483423051776",
+        "conversation_id": "2107759518411309219",
+        "created_at": "2026-10-07T09:06:44.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T10:06:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107759518411309219"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107759518411309219",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3090,
+          "impression_count": 6223509,
+          "like_count": 96744,
+          "quote_count": 1007,
+          "reply_count": 162,
+          "retweet_count": 7306
+        },
+        "reply_settings": "everyone",
+        "text": "ちょっと注意されただけで死にたくなる"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-12T12:32:29.000Z",
+        "description": "🇹🇼|2011|🩸💊\n查成分回fo回私信\n不聊騷不賣福不約\n直fo就是喜歡你",
+        "id": "1668234754125344768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108207623724249148",
+        "name": "魚",
+        "pinned_tweet_id": "2088014202200068324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668234754125344768/1756263536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087966983476436992/PFSRGZXf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1068,
+          "following_count": 837,
+          "like_count": 3318,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 980
+        },
+        "url": "",
+        "username": "Reinai_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-30T22:13:46.000Z",
+        "description": "死ぬ気でやるしかない、早く一人前になりたい\n毎日最高な一日になりますように\n\n26卒みなさんみな友達",
+        "id": "1432466483423051776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108176517155164276",
+        "name": "26卒",
+        "pinned_tweet_id": "2096554846707208318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1432466483423051776/1786276764",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071217261096910849/cnG0e1PX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 920,
+          "like_count": 134,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 328
+        },
+        "url": "",
+        "username": "r556zQfUgNZldW0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

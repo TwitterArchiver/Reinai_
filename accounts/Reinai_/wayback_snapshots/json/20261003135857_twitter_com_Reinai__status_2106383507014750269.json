@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1668234754125344768",
+    "conversation_id": "2106375767227842831",
+    "created_at": "2026-10-03T13:58:57.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T14:58:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106383507014750269"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1559077666321342464",
+          "start": 0,
+          "username": "hyyng6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106383507014750269",
+    "in_reply_to_user_id": "1559077666321342464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106378939065372964",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hyyng6 我超愛抱抱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1668234754125344768",
+        "conversation_id": "2106375767227842831",
+        "created_at": "2026-10-03T13:58:57.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T14:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106383507014750269"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1559077666321342464",
+              "start": 0,
+              "username": "hyyng6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106383507014750269",
+        "in_reply_to_user_id": "1559077666321342464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106378939065372964",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyyng6 我超愛抱抱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1559077666321342464",
+        "conversation_id": "2106375767227842831",
+        "created_at": "2026-10-03T13:40:48.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T14:40:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106378939065372964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1668234754125344768",
+              "start": 0,
+              "username": "Reinai_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106378939065372964",
+        "in_reply_to_user_id": "1668234754125344768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106375767227842831",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Reinai_ 抱抱非常好\n我超愛抱抱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-06-12T12:32:29.000Z",
+        "description": "🇹🇼|2011|🩸💊\n查成分回fo回私信\n不聊騷不賣福不約\n直fo就是喜歡你",
+        "id": "1668234754125344768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106383507014750269",
+        "name": "魚",
+        "pinned_tweet_id": "2088014202200068324",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668234754125344768/1756263536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087966983476436992/PFSRGZXf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1009,
+          "following_count": 834,
+          "like_count": 3146,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 907
+        },
+        "url": "",
+        "username": "Reinai_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-15T07:21:07.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/inkinnk",
+                "end": 23,
+                "expanded_url": "https://t.me/inkinnk",
+                "start": 0,
+                "url": "https://t.co/VpEdd7mVZa"
+              }
+            ]
+          }
+        },
+        "id": "1559077666321342464",
+        "is_identity_verified": false,
+        "location": "Hsinchu County, Taiwan",
+        "most_recent_tweet_id": "2106379401156067698",
+        "name": "ni",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559077666321342464/1686297600",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1633315381854224386/qvZY-qe7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 255,
+          "following_count": 1490,
+          "like_count": 282,
+          "listed_count": 3,
+          "media_count": 1,
+          "tweet_count": 380
+        },
+        "url": "https://t.co/VpEdd7mVZa",
+        "username": "hyyng6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
